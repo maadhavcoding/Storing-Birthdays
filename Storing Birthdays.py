@@ -1,0 +1,5 @@
+print("friend 1 = october 7")
+print("friend 2 = july 17")
+print("friend 3 = march 11")
+print("friend 4 = december 8")
+print("friend 5 = january 1")
